@@ -25,7 +25,7 @@ export const usuariosMock = [
     { id: 4, nombre: "Tomás Ojeda",         email: "persona21@ejemplo.com",         rol: "supervisor", encargado: "NO", sucursal: "Lucciano's Martinez GBA",          activo: "SI" },
     { id: 5, nombre: "Ever Rodríguez",      email: "persona06@ejemplo.com",      rol: "supervisor", encargado: "NO", sucursal: "Lucciano's Recoleta CABA",          activo: "SI" },
     { id: 6, nombre: "Lourdes Garcia",      email: "persona12@ejemplo.com",      rol: "supervisor", encargado: "NO", sucursal: "Lucciano's Devoto CABA",            activo: "SI" },
-    { id: 7, nombre: "Nicolas Lopez",       email: "persona17@ejemplo.com",       rol: "supervisor", encargado: "NO", sucursal: "Lucciano's Central Mar del Plata",  activo: "SI" },
+    { id: 7, nombre: "Nicolas Lopez",       email: "persona17@ejemplo.com",       rol: "supervisor", encargado: "NO", sucursal: "Lucciano's Central Mar del Plata",  activo: "SI", capacitador: "SI" },
     { id: 8, nombre: "Ivan Herrera",        email: "persona10@ejemplo.com",        rol: "supervisor", encargado: "NO", sucursal: "Lucciano's Nuevocentro Córdoba",    activo: "SI" },
     { id: 9, nombre: "Barbara Riccitelli",  email: "persona03@ejemplo.com",  rol: "supervisor", encargado: "NO", sucursal: "Lucciano's Shopping Abasto CABA",   activo: "SI" },
 
