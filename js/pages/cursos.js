@@ -358,6 +358,23 @@ const VIDEOS_EXTRA_POR_LECCION = {
 // leer con calma, algo que un video con transición automática no
 // permite.
 const IMAGENES_POR_LECCION = {
+    // Lección 9 de Heladería, "Variegatos y Decoraciones" (\n = nombre arriba, detalle abajo).
+    77: [
+        { src: "assets/img/decoraciones/tiramisu-pistacchio.jpg", caption: "Tiramisú al Pistacchio\nCacao en los laterales, 35 g de granella al centro y 1 vainilla cortada al medio, adelante." },
+        { src: "assets/img/decoraciones/mascarpone.jpg", caption: "Mascarpone c/ Frutos del Bosque\nVariegato de frutos rojos." },
+        { src: "assets/img/decoraciones/maracuya.jpg", caption: "Mousse de Maracuyá\nVariegato de maracuyá con semillas." },
+        { src: "assets/img/decoraciones/tramontana.jpg", caption: "Tramontana\nSalsa de caramelo, gota de dulce de leche repostero y microgalletitas por encima." },
+        { src: "assets/img/decoraciones/banana-split.jpg", caption: "Banana Split\nHilos de stracciatella y gota grande de dulce de leche repostero sobre los picos." },
+        { src: "assets/img/decoraciones/cheesecake.jpg", caption: "Cheesecake al Pistacchio\n200 g de crumble de pistacho en toda la superficie." },
+        { src: "assets/img/decoraciones/tiramisu.jpg", caption: "Tiramisú\nCacao en polvo por encima." },
+        { src: "assets/img/decoraciones/flan.jpg", caption: "Flan\nSalsa de caramelo." },
+        { src: "assets/img/decoraciones/frutilla.jpg", caption: "Frutilla\nUna frutilla en forma de abanico." },
+        { src: "assets/img/decoraciones/frutilla-naranja.jpg", caption: "Frutilla con naranja\nUna rodaja de naranja y una frutilla en forma de abanico." },
+        { src: "assets/img/decoraciones/pomelo.jpg", caption: "Pomelo\nDos rodajas de pomelo." },
+        { src: "assets/img/decoraciones/mandarina.jpg", caption: "Mandarina\nTres gajos de mandarina prolijos." },
+        { src: "assets/img/decoraciones/limon.jpg", caption: "Limón\nTres rodajas de limón." },
+        { src: "assets/img/decoraciones/vasubeda.jpg", caption: "Vasubeda\nUna rodaja de limón, una de naranja y dos hojas de albahaca." },
+    ],
     1786746818551: [
         { src: "assets/img/cafeteria/hotchocolate-final-cup.jpg", caption: "Hot Chocolate — portada" },
         { src: "assets/img/cafeteria/hotchocolate-armado-1.jpg", caption: "01 · Verificar los componentes" },

@@ -10,7 +10,7 @@
  * Entorno de STAGING (REPO) vs PRODUCCIÓN, decidido por el dominio
  * EXACTO de REPO (no por sufijo *.github.io) — porque producción
  * también pasó a vivir en GitHub Pages, bajo una cuenta distinta
- * (persona13@ejemplo.com), y ambos dominios terminan en
+ * (la cuenta del proyecto), y ambos dominios terminan en
  * ".github.io". Si detectáramos por sufijo, producción caería en
  * modo STAGING por error.
  *   - REPO_HOSTNAME (siscap-luccianos.github.io) → REPO: usa el
@@ -182,7 +182,7 @@ export const PUSH_DISPONIBLE = !!FIREBASE_CONFIG.apiKey && !!FIREBASE_VAPID_KEY;
  *  saber de un vistazo qué versión corre en cada entorno y no
  *  confundir REPO con producción. Se sube a mano cada vez que se
  *  pushea un cambio — no hay build step que lo automatice. */
-export const VERSION = "0.13.8";
+export const VERSION = "0.13.11";
 
 export const EMPRESA = {
     nombre: "Lucciano's",
